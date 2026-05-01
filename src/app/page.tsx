@@ -42,6 +42,7 @@ export default function LandingPage() {
       <HeroCentered
       title="Engineering Flow. Powering Global Trade."
       description="Port Conveyors Limited delivers world-class conveyor solutions engineered for efficiency, durability, and precision in demanding industrial environments."
+      background={{ variant: "gradient-bars" }}
       avatars={[
         { src: "http://img.b2bpic.net/free-photo/front-view-happy-man-with-helmet-crossed-arms_23-2148269266.jpg", alt: "female industrial engineer headshot" },
         { src: "http://img.b2bpic.net/free-photo/delivery-man-with-package_23-2148889997.jpg", alt: "logistics consultant portrait" },
