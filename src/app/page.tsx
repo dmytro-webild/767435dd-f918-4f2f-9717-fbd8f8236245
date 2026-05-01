@@ -40,7 +40,6 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroCentered
-      background={{ variant: "radial-gradient" }}
       title="Engineering Flow. Powering Global Trade."
       description="Port Conveyors Limited delivers world-class conveyor solutions engineered for efficiency, durability, and precision in demanding industrial environments."
       avatars={[
@@ -60,6 +59,8 @@ export default function LandingPage() {
       names={["Global Ports Authority", "Apex Mining Group", "LogiTech Solutions", "Marine Handling Co", "Pacific Rail & Port", "Bulk Industry Services", "Northern Logistics"]}
       title="Trusted by Industry Leaders"
       description="Partnering with the world's most demanding industrial operations."
+      textboxLayout="default"
+      useInvertedBackground={false}
     />
   </div>
 
@@ -88,6 +89,7 @@ export default function LandingPage() {
         { title: "Maintenance", description: "Predictive maintenance and system optimization.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-s-hand-with-bicycle-parts-workshop_23-2147892661.jpg" },
       ]}
       textboxLayout="default"
+      useInvertedBackground={false}
     />
   </div>
 
@@ -103,6 +105,7 @@ export default function LandingPage() {
       title="Client Success Stories"
       description="Hear how we've powered industrial efficiency across the globe."
       textboxLayout="default"
+      useInvertedBackground={false}
     />
   </div>
 
